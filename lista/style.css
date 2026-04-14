@@ -47,3 +47,18 @@ li {
     border-radius: 10px;
     margin-bottom: 10px;
 }
+
+.container{
+    display: flex;
+    justify-content: center;
+}
+
+.botao{
+    display: flex;
+    justify-content: center;
+}
+
+.lista{
+    display: flex;
+    justify-content: center;
+}
